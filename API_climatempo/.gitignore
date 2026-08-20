@@ -1,0 +1,15 @@
+# Variáveis de ambiente (API key)
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Editores
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store

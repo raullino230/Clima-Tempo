@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="static/home.css">
+    <title>Clima Tempo</title>
+</head>
+    <body>
+        <div class="topo">
+            <h1>Vale Apena Sair De Casa Hoje?</h1>
+
+            <form id="form-busca">
+                <input type="text" id="cidade" name="cidade" placeholder="Digite a cidade" required>
+                <button type="button" id="btn-clima">Ver clima</button>
+                <button type="button" id="btn-previsao">Ver previsão</button>
+            </form>
+    </div>
+
+
+
+    <div id="resultado"></div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
